@@ -1,4 +1,4 @@
-﻿namespace DONT_TOUCH.Enums
+namespace DONT_TOUCH.Enums
 {
     public enum BlockType
     {
@@ -27,5 +27,8 @@
         CullingZone = 41,
         Generator = 42,
         CameraTransfer = 43,
+        TeslaGate = 44,
+        Elevator = 45,
+        ElevatorDoor = 46,
     }
 }
